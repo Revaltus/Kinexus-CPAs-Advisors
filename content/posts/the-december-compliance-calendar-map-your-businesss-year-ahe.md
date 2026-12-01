@@ -21,7 +21,7 @@ faq_block: [{"question":"What is a business compliance calendar?","answer":"It i
 
 *By Kinexus CPAs — Dedicated partner for construction business growth and financial success in St. George, Utah, serving clients in the American Southwest and across the United States.*
 
-Most business owners know their big tax dates. It's the quiet ones that cost money: an insurance policy that renewed at a higher rate because nobody asked for quotes, an equipment lease that rolled into another 36 months, a license that lapsed the week a big contract was due. None of these is a hard problem. They are calendar problems, and December is the best month to solve them, because you are already looking back at the year and forward to the next one.
+Most owners know their big tax dates. It's the quiet ones that cost money: an insurance policy that renewed at a higher rate because nobody asked for quotes, an equipment lease that rolled into another 36 months, a license that lapsed the week a big contract was due. None of these is a hard problem. They are calendar problems, and December is the best month to solve them, because you are already looking back at the year and forward to the next one.
 
 This post walks through how to build a business compliance calendar for your company, what belongs on it, and which dates to pin down before January.
 
