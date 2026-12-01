@@ -8,7 +8,6 @@ excerpt: "Insurance renewals, license dates, auto-renewing contracts, and state 
 image: adobestock-1860660990.png
 image_alt: "Business owner reviewing a wall calendar and paperwork while planning the year ahead"
 tags: ["Small Business", "Year-End Planning", "Compliance"]
-categories: [c-1ae848]
 meta_title: "Business Compliance Calendar for Owners | Year-End Planning"
 meta_description: "Build a business compliance calendar for your company: insurance, licenses, contracts, state reports, and tax dates, set before January."
 target_keyword: "business compliance calendar"
