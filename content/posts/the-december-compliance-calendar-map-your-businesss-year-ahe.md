@@ -1,7 +1,7 @@
 ---
 title: "The December Compliance Calendar for Business Owners"
 slug: the-december-compliance-calendar-map-your-businesss-year-ahe
-date: 2026-11-24
+date: 2026-12-01
 content_type: blog
 author: "Shawn T. Gubler, CPA, CTC, MAcc"
 excerpt: "Insurance renewals, license dates, auto-renewing contracts, and state filings are easy to miss. Build one calendar in December so January starts with clear dates."
