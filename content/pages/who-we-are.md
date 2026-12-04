@@ -120,22 +120,6 @@ Administrative Assistant
 photo: Paeton-1.png
 Office Administrator
 
-### Peter Williams, EA, MAcc
-photo: Peter-2.png
-Senior Tax Professional
-
-### Andy Stewart
-photo: image.png
-Partner
-
-### Dana Charlton
-photo: dana-charlton-avatar.svg
-Team member (role unspecified)
-
-### Mandi Clark
-photo: mandi-clark-avatar.svg
-Operations support staff
-
 <!-- block: content-split | variant: image-left | image: st-george-utah-small-business-district.jpg | alt: "Small business storefronts along a street in St. George, Utah" | query: "small business street st george utah" -->
 ## Rooted in St. George, focused on your growth
 
