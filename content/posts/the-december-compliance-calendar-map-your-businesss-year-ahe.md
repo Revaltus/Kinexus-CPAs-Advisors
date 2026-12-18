@@ -109,24 +109,6 @@ This is also where year-round planning pays off. At Kinexus, the business owners
 
 If you have a few entities, such as an operating company, an equipment company, and a property holding company, each one has its own renewal dates and filings. That is the kind of detail that gets missed when no one owns the calendar.
 
-## Common Questions
-
-**What is a business compliance calendar?**
-
-It is a single schedule of every recurring date your company must meet: tax filings, state renewals, licenses, insurance and contract renewals, and payroll deadlines. It should also include lender reviews and lease notice windows. The point is to see conflicts and gaps in one place, with a named owner for each item.
-
-**When should a business owner start a business insurance renewal review?**
-
-Start 60 to 90 days before each policy expires. That is enough time to correct revenue and payroll figures, get competing quotes, and ask your agent about changes in coverage. Workers' comp is worth checking against your payroll by class code, since premiums are audited after the term ends.
-
-**What are the annual state report deadlines for a Utah business?**
-
-Utah entities renew annually with the state, generally by the end of the month in which they were originally registered. Check your entity's anniversary month on the state business portal, then set a reminder 30 days ahead. Each entity you own has its own date, so a multi-entity owner may have several.
-
-**Who should own the compliance calendar?**
-
-One person inside the company should own it, typically the office manager or controller, with your CPA reviewing the tax and financial dates. Shared ownership usually means no ownership. The owner of the calendar should have the authority to chase documents and make sure renewals are actually completed.
-
 ## Set up your calendar with Kinexus
 
 If you want a compliance calendar built around your insurance, licenses, contracts, and tax dates, [contact Kinexus CPAs & Advisors](/contact) and we will go through it with you in December, before the new year starts.
