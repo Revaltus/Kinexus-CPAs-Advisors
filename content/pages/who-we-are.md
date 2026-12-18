@@ -61,40 +61,64 @@ icon: Briefcase
 
 Consultants, agencies, coaches, staffing firms, and IT providers get entity structuring and cash flow planning built for scaling revenue without scaling overhead.
 
-<!-- block: team-grid | variant: 3-col -->
-## Meet the team behind your financial strategy
-
-Credentials tell you what a person has studied. Tenure tells you what they've actually solved. Our team carries both.
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
 
 ### Shawn T. Gubler, CPA, CTC, MAcc
+photo: Shawn-Gubler.webp
 Managing Partner
 
-Shawn holds a Certified Tax Coach (CTC) designation alongside his CPA license and Master of Accounting, a combination that shows up in how the firm approaches tax planning: proactive, strategy-first, and built around minimizing lifetime tax liability rather than just filing on time.
-
 ### RJ Mathews, CPA
+photo: RJ-Matthews.webp
 Partner
 
-RJ works closely with construction and real estate clients on entity structuring and business tax strategy, translating complex tax code into decisions owners can act on.
+### Andrew (Andy) James Stewart, EA
+photo: image.png
+Partner
+
+### Katie Bowles
+photo: image-1.png
+Partner & Operations Manager
 
 ### Chase Gubler, CPA, MAcc
-Partner
+photo: image-4.png
+Tax Professional
 
-Chase brings a Master of Accounting and CPA license to business management and advisory engagements, helping growing companies build financial systems that scale.
+### Spencer Simmons, EA
+photo: Spencer-Simmons.jpg
+Tax Professional
+
+### Quade Jones
+photo: image-5.png
+Tax Professional
 
 ### Morgan Nethercott, CPA
-CPA
+photo: Morgan.png
+Tax Professional
 
-Morgan supports business and personal tax clients with a focus on accuracy and year-round communication, not just April deadlines.
+### Candi McMullin
+photo: image-6.png
+Payroll Specialist
 
-### Peter Williams, EA, MAcc
-Enrolled Agent
+### Leslye Haws
+photo: image-9.png
+Bookkeeping Specialist
 
-As an Enrolled Agent with a Master of Accounting, Peter represents clients directly before the IRS on audits, notices, and resolution cases.
+### Shelby Barlow
+photo: Shelby.png
+Bookkeeping Specialist
 
-### Andrew Stewart, EA
-Enrolled Agent
+### Payton Wilcox
+photo: Payton.png
+Firm Administrator
 
-Known around the office as Andy, Andrew is an Enrolled Agent providing audit protection and IRS representation for clients who'd rather not deal with the agency alone.
+### Madi Clark
+photo: madi-clark.webp
+Administrative Assistant
+
+### Paeton Szczepaniak
+photo: Paeton-1.png
+Office Administrator
 
 <!-- block: content-split | variant: image-left | image: st-george-utah-small-business-district.jpg | alt: "Small business storefronts along a street in St. George, Utah" | query: "small business street st george utah" -->
 ## Rooted in St. George, focused on your growth
