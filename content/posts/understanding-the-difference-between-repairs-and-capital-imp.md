@@ -104,8 +104,6 @@ This one applies to buildings only and is available to qualifying smaller busine
 
 The examples below are illustrations only. They show how the tests may apply across different types of businesses.
 
-![Mechanic servicing the engine of a heavy construction truck in a shop](/content-assets/heavy-equipment-engine-maintenance.jpg)
-
 | Industry | Hypothetical spend | Likely treatment | Why |
 |---|---|---|---|
 | Restaurant | Patching a small leak in a kitchen roof | Often a repair | Localized fix |
