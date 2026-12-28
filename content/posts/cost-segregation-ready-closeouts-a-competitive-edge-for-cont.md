@@ -1,7 +1,7 @@
 ---
 title: "Cost segregation ready closeout packages: a competitive edge for contractors"
 slug: cost-segregation-ready-closeouts-a-competitive-edge-for-cont
-date: 2026-10-19
+date: 2027-01-01
 content_type: article
 author: "Shawn T. Gubler, CPA, CTC, MAcc"
 excerpt: "Owners want cost-segregation-ready records at turnover. Here is what to include, how to build it into your workflow, and how it supports your developer relationships."
