@@ -5,7 +5,7 @@ date: 2026-10-19
 content_type: article
 author: "Shawn T. Gubler, CPA, CTC, MAcc"
 excerpt: "Developers want cost-segregation-ready records at turnover. Here is what to include, how to build it into your workflow, and why it helps you win and keep developer work."
-image: contractor-reviewing-closeout-documents.jpg
+image: kinexus-cost-segregation-closeouts.png
 image_alt: "Contractor reviewing project documents and plans on a construction site"
 tags: ["Construction", "Cost Segregation", "Real Estate Tax", "Contractor Growth"]
 meta_title: "Cost Segregation Ready Closeout Package for Contractors"
