@@ -15,6 +15,7 @@ secondary_keywords: ["cost segregation for contractors", "construction closeout 
 canonical_url: https://stgcpas.com/resources/cost-segregation-ready-closeouts-a-competitive-edge-for-cont
 schema_markup: "Article"
 answer_block: "A cost-segregation-ready closeout package is a set of itemized project records delivered at turnover, including a detailed schedule of values, change order scopes, subcontractor invoices, as-built drawings, and a site work breakdown. It gives the owner's study provider organized source information, and it is a practical way for contractors to support developer clients."
+faq_block: [{"question":"What is a cost-segregation-ready closeout package?","answer":"It is a set of organized, itemized project records delivered at turnover, such as a detailed schedule of values, a change order log with scope descriptions, subcontractor and supplier invoices, as-built drawings, and a site work breakdown. It gives the owner's study provider clear source information to work from."},{"question":"Does the contractor prepare the cost segregation study?","answer":"No. The study is usually prepared by an engineering-based specialist hired by the property owner, and the owner's tax advisor applies the results. A contractor's role is to supply organized, itemized cost records so the provider can work from actual project costs rather than estimates."},{"question":"Is bonus depreciation available for new construction?","answer":"Bonus depreciation rules have changed several times, including through legislation enacted in 2025. Eligibility depends on dates such as acquisition, construction start, and placed-in-service, along with other factors. The IRS website has current guidance, and the owner's tax advisor can confirm what applies to a specific project."},{"question":"What documents do study providers typically ask contractors for?","answer":"Common requests include an itemized schedule of values, a final cost report by cost code, a change order log, subcontractor contracts and invoices, material and equipment invoices, as-built drawings, finish schedules, a site work breakdown, and the certificate of occupancy. Requirements vary by project, so ask the owner's provider about their preferences."},{"question":"What is the most common documentation gap on closeout?","answer":"Lump-sum trade lines on the schedule of values, such as a single electrical or sitework amount, are a frequent sticking point. A provider cannot allocate cost to individual components from one figure. Itemizing site work, finishes, and specialty systems at bid stage makes the later process smoother."},{"question":"When should a contractor start building the closeout package?","answer":"Ideally at bid and contract stage. Structure the schedule of values with site work separated, map job cost codes to it, add scope descriptions to change orders, and file invoices by cost code as the job progresses. Building the package during construction is typically easier than assembling it afterward."},{"question":"Should a contractor charge for a cost-segregation-ready closeout package?","answer":"Approaches vary. Some contractors include it as standard, some add a defined line item on larger or more complex projects, and some offer standard and enhanced tiers. Whatever you choose, describe what the package covers in your proposal, and review contract language with your attorney."}]
 ---
 Picture a general contractor in St. George handing over a new multifamily building. Soon after, the owner's tax team asks for a cost breakdown detailed enough to separate cabinetry, specialty electrical, parking areas, and site utilities from the building shell. If the schedule of values and job cost records were set up with that request in mind, the answer is quick and simple. This scenario is hypothetical, but it reflects a request owners commonly make.
 
@@ -118,3 +119,27 @@ The same records feed your own WIP schedule. Good closeout habits and good [cons
 ## Build the package before your next turnover
 
 If you build for developers in St George, or anywhere in Utah, our team can help you set up cost coding, a schedule of values format, and a closeout checklist that fits your project team's workflow. [Contact Kinexus CPAs & Advisors](/contact) to talk through your next project before the first pay application goes out.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is a cost-segregation-ready closeout package?**
+A: It is a set of organized, itemized project records delivered at turnover, such as a detailed schedule of values, a change order log with scope descriptions, subcontractor and supplier invoices, as-built drawings, and a site work breakdown. It gives the owner's study provider clear source information to work from.
+
+**Q: Does the contractor prepare the cost segregation study?**
+A: No. The study is usually prepared by an engineering-based specialist hired by the property owner, and the owner's tax advisor applies the results. A contractor's role is to supply organized, itemized cost records so the provider can work from actual project costs rather than estimates.
+
+**Q: Is bonus depreciation available for new construction?**
+A: Bonus depreciation rules have changed several times, including through legislation enacted in 2025. Eligibility depends on dates such as acquisition, construction start, and placed-in-service, along with other factors. The IRS website has current guidance, and the owner's tax advisor can confirm what applies to a specific project.
+
+**Q: What documents do study providers typically ask contractors for?**
+A: Common requests include an itemized schedule of values, a final cost report by cost code, a change order log, subcontractor contracts and invoices, material and equipment invoices, as-built drawings, finish schedules, a site work breakdown, and the certificate of occupancy. Requirements vary by project, so ask the owner's provider about their preferences.
+
+**Q: What is the most common documentation gap on closeout?**
+A: Lump-sum trade lines on the schedule of values, such as a single electrical or sitework amount, are a frequent sticking point. A provider cannot allocate cost to individual components from one figure. Itemizing site work, finishes, and specialty systems at bid stage makes the later process smoother.
+
+**Q: When should a contractor start building the closeout package?**
+A: Ideally at bid and contract stage. Structure the schedule of values with site work separated, map job cost codes to it, add scope descriptions to change orders, and file invoices by cost code as the job progresses. Building the package during construction is typically easier than assembling it afterward.
+
+**Q: Should a contractor charge for a cost-segregation-ready closeout package?**
+A: Approaches vary. Some contractors include it as standard, some add a defined line item on larger or more complex projects, and some offer standard and enhanced tiers. Whatever you choose, describe what the package covers in your proposal, and review contract language with your attorney.
