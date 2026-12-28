@@ -151,7 +151,7 @@ Work through these questions in order, and stop when you reach a clear answer.
 
 If you own rental real estate, the same tests apply property by property.
 
-If you have an invoice you are unsure how to classify, or a larger purchase planned for your restaurant, rental property, medical practice, service business, or construction company, [contact Kinexus CPAs & Advisors](https://stgcpas.com/contact/) before you pay or file. Our team will review your fixed asset schedule, discuss your options, and help you plan with confidence.
+If you have an invoice you are unsure how to classify, or a larger purchase planned for your [restaurant](https://stgcpas.com/who-we-serve/restaurants/), [rental property](https://stgcpas.com/who-we-serve/real-estate/), [medical practice](https://stgcpas.com/who-we-serve/medical-professionals/), or [service business](https://stgcpas.com/who-we-serve/service-based-businesses/), [contact Kinexus CPAs & Advisors](https://stgcpas.com/contact/) before you pay or file. Our team will review your fixed asset schedule, discuss your options, and help you plan with confidence.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
