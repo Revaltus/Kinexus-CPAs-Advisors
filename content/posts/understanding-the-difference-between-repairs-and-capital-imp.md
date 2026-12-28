@@ -123,7 +123,7 @@ Costs that directly benefit or are incurred because of an improvement are genera
 
 ## When capitalizing is the better move: Section 179 and bonus depreciation
 
-Capitalizing does not always mean a slow deduction. [Publication 946](https://www.irs.gov/publications/p946) covers the depreciation options. Depending on the property, Section 179 expensing or bonus depreciation may allow faster recovery of equipment and certain improvements. Eligibility, limits, and phase-outs change with tax legislation, and not every building improvement qualifies. For current Section 179 limit details, see the [IRS guidance in rp-26-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf).
+Capitalizing does not always mean a slow deduction. [Publication 946](https://www.irs.gov/publications/p946) covers the depreciation options. Depending on the property, Section 179 expensing or bonus depreciation may allow faster recovery of equipment and certain improvements. Eligibility, limits, and phase-outs change with tax legislation, and not every building improvement qualifies. For current Section 179 limit details, see section 3.26 of the [IRS guidance in rp-26-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf).
 
 So the decision is often not only repair versus improvement but how quickly you recover an improvement. A Section 179 deduction can be limited by taxable income, and the timing of when property is placed in service matters. State rules may also differ from federal rules.
 
