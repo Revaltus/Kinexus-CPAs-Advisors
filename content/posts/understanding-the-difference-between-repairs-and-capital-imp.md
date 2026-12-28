@@ -1,11 +1,11 @@
 ---
 title: "Repair or Capital Improvement? How to Decide Whether to Deduct or Depreciate"
 slug: understanding-the-difference-between-repairs-and-capital-imp
-date: 2026-12-28
+date: 2027-01-01
 content_type: article
 author: "Shawn T. Gubler, CPA, CTC, MAcc"
 excerpt: "The IRS tangible property rules help decide whether an invoice is a deduction now or an asset you depreciate. Here is a practical framework for restaurants, real estate owners, medical practices, service businesses, and contractors."
-image: contractor-reviewing-roof-repair-invoice.jpg
+image: kinexus-repair-or-capital-improvement.png
 image_alt: "Roofing contractor repairing a commercial building roof on a sunny day"
 tags: ["Restaurants", "Real Estate", "Medical Professionals", "Service-Based Businesses", "Construction", "Tax Planning", "Depreciation"]
 categories: [c-1ae848, c-5109a7]
