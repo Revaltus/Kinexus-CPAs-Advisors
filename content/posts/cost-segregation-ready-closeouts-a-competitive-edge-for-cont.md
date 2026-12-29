@@ -8,6 +8,7 @@ excerpt: "Owners want cost-segregation-ready records at turnover. Here is what t
 image: kinexus-cost-segregation-closeouts.png
 image_alt: "Contractor reviewing project documents and plans on a construction site"
 tags: ["Construction", "Cost Segregation", "Real Estate Tax", "Contractor Growth"]
+categories: [c-1ae848, c-5109a7]
 meta_title: "Cost Segregation Ready Closeout Package for Contractors"
 meta_description: "A cost segregation ready closeout package helps St George contractors support developer clients. See the checklist, common gaps, and how to build it into projects."
 target_keyword: "cost segregation ready closeout package"
