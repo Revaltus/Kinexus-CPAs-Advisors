@@ -8,7 +8,7 @@ excerpt: "The IRS tangible property rules help decide whether an invoice is a de
 image: kinexus-repair-or-capital-improvement.png
 image_alt: "Roofing contractor repairing a commercial building roof on a sunny day"
 tags: ["Restaurants", "Real Estate", "Medical Professionals", "Service-Based Businesses", "Construction", "Tax Planning", "Depreciation"]
-categories: [c-1ae848, c-5109a7]
+categories: [c-1ae848]
 meta_title: "Repairs vs Capital Improvements for Your Business | Kinexus"
 meta_description: "Repairs vs capital improvements for restaurants, real estate, medical, service businesses, and contractors: the IRS betterment, adaptation, and restoration tests and safe harbors."
 target_keyword: "repairs vs capital improvements"
